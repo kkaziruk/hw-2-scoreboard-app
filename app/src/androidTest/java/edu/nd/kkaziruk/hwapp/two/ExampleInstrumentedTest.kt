@@ -1,4 +1,4 @@
-package edu.nd.pmcburne.hwapp.one
+package edu.nd.kkaziruk.hwapp.two
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
