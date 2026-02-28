@@ -21,7 +21,6 @@ data class ParsedGame(
     val contestClock: String?,
     val winner: String?
 )
-
 class NcaaScoreboardService {
 
     private val client = OkHttpClient()
